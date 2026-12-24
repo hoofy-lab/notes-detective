@@ -1,5 +1,5 @@
-import glob, json, os, sentry_sdk
-from config import is_fixed, set_content
+import glob, json, os, re, sentry_sdk
+from config import is_fixed, set_content, word_search
 
 NOTES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "notes")  # independent of the cwd
 
@@ -18,10 +18,23 @@ def search_notes(query):
         raise ValueError("query must not be empty")
     needle = str(query).lower()
     hits = []
-    for p in _note_paths():
-        for n, line in enumerate(_read_lines(p), 1):
-            if needle in line.lower():
-                hits.append((os.path.basename(p), n, line))
+    if word_search():
+        # v3: the model often searches for a phrase that appears nowhere ("database password rotation").
+        # Score each line by how many of the query's words it contains and keep the best ones.
+        words = set(re.findall(r"[a-z0-9]{3,}", needle)) or {needle.strip()}
+        scored = []
+        for p in _note_paths():
+            for n, line in enumerate(_read_lines(p), 1):
+                low = line.lower()
+                score = sum(w in low for w in words)
+                if score * 2 >= len(words):  # at least half of the words
+                    scored.append((-score, os.path.basename(p), n, line))
+        hits = [(f, n, l) for _, f, n, l in sorted(scored)]
+    else:
+        for p in _note_paths():
+            for n, line in enumerate(_read_lines(p), 1):
+                if needle in line.lower():
+                    hits.append((os.path.basename(p), n, line))
     if is_fixed():  # fix: return snippets with line numbers, capped
         return "\n".join(f"{f}:{n}: {l[:160]}" for f, n, l in hits[:5]) or "no matches"
     return "\n".join(sorted({f for f, _, _ in hits})) or "no matches"  # naive: names only

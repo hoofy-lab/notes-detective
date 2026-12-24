@@ -1,6 +1,6 @@
-import os, sys, sentry_sdk
-from config import get_mode, trace_content
-from agent import run, FAILED_PREFIX
+import os, sys, time, sentry_sdk
+from config import get_mode, run_label, trace_content
+from agent import run, FAILED_PREFIX, LAST_STATS
 
 QUESTIONS = [
     "When is the Heron project launch?",
@@ -8,6 +8,7 @@ QUESTIONS = [
     "When does the on-call handoff happen?",
 ]
 RUNS = int(os.getenv("RUNS", "3"))
+PRINT_STATS = os.getenv("PRINT_STATS", "").strip() == "1"  # one extra line per question, for runs without Sentry
 
 
 def _strip_paths(event, hint):
@@ -45,7 +46,8 @@ def _init_sentry(mode):
 
 def main():
     try:
-        mode = get_mode()
+        get_mode()
+        mode = run_label()  # also validates PROMPT_MODE / TOOLS_MODE
     except ValueError as e:
         sys.exit(str(e))
     _init_sentry(mode)
@@ -53,6 +55,8 @@ def main():
     failures = 0
     for _ in range(RUNS):
         for q in QUESTIONS:
+            LAST_STATS.clear()
+            started = time.perf_counter()
             try:
                 # plain transaction as the root (SDK 2.x only sends spans inside one);
                 # the single gen_ai.invoke_agent span lives in agent.run()
@@ -64,6 +68,9 @@ def main():
             if answer.startswith(FAILED_PREFIX):
                 failures += 1
             print(q, "->", answer)
+            if PRINT_STATS and LAST_STATS:
+                print(f"  [stats] seconds={time.perf_counter() - started:.1f} "
+                      + " ".join(f"{k}={v}" for k, v in LAST_STATS.items()))
     sentry_sdk.flush()
     if failures:
         print(f"{failures} question run(s) failed; see the lines marked '{FAILED_PREFIX}'.")

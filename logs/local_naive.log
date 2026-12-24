@@ -1,0 +1,22 @@
+start 2026-12-24 08:02:20 AGENT_MODE=naive (CPU-only Ollama, no Sentry)
+[warn] SENTRY_DSN is not set: running without sending traces.
+mode=naive runs=3 trace_content=True
+When is the Heron project launch? -> Based on the information found in the note, the Heron project launch date is scheduled for 2027-03-14. However, please note that this is a specific instance and there might be other instances or updates regarding the launch date. If you need more information, I can perform another search.
+  [stats] seconds=66.6 input_tokens=4240 output_tokens=188 steps=3 tool_calls=2 duplicate_calls=0 chat_input_tokens=[229, 302, 3709] tool_output_chars=[('search_notes', 10), ('read_note', 19205)]
+How often does the staging database password rotate? -> There were no notes found that specifically mention how often the staging database password rotates. Could you provide more context or details about the database system you're referring to? This might help in finding relevant information.
+  [stats] seconds=12.2 input_tokens=514 output_tokens=148 steps=2 tool_calls=1 duplicate_calls=0 chat_input_tokens=[230, 284] tool_output_chars=[('search_notes', 10)]
+When does the on-call handoff happen? -> The on-call handoff happens at 09:30 UTC on Mondays.
+  [stats] seconds=50.1 input_tokens=4176 output_tokens=97 steps=3 tool_calls=2 duplicate_calls=0 chat_input_tokens=[230, 275, 3671] tool_output_chars=[('search_notes', 10), ('read_note', 19204)]
+When is the Heron project launch? -> I don't have direct information about specific projects like the Heron project launch date. To find this information, I would need to search through relevant notes or databases. Could you please provide me with some notes or context where such information might be stored? Otherwise, I recommend checking official project announcements or communications channels for the most accurate and up-to-date information.
+  [stats] seconds=5.4 input_tokens=229 output_tokens=72 steps=1 tool_calls=0 duplicate_calls=0 chat_input_tokens=[229] tool_output_chars=[]
+How often does the staging database password rotate? -> There were no notes found that specifically mention how often the staging database password rotates. Could you provide more context or details about the database system you're referring to? This might help in finding relevant information.
+  [stats] seconds=11.6 input_tokens=514 output_tokens=148 steps=2 tool_calls=1 duplicate_calls=0 chat_input_tokens=[230, 284] tool_output_chars=[('search_notes', 10)]
+When does the on-call handoff happen? -> The on-call handoff happens at 09:30 UTC on Mondays, according to the note found.
+  [stats] seconds=53.8 input_tokens=4203 output_tokens=139 steps=3 tool_calls=2 duplicate_calls=0 chat_input_tokens=[230, 288, 3685] tool_output_chars=[('search_notes', 10), ('read_note', 19204)]
+When is the Heron project launch? -> Based on the notes provided, the Heron project launch date is scheduled for 2027-03-14.
+  [stats] seconds=51.1 input_tokens=4177 output_tokens=108 steps=3 tool_calls=2 duplicate_calls=0 chat_input_tokens=[229, 274, 3674] tool_output_chars=[('search_notes', 10), ('read_note', 19205)]
+How often does the staging database password rotate? -> The staging database password rotates every 45 days, as indicated in the note.
+  [stats] seconds=49.2 input_tokens=4176 output_tokens=93 steps=3 tool_calls=2 duplicate_calls=0 chat_input_tokens=[230, 276, 3670] tool_output_chars=[('search_notes', 10), ('read_note', 19222)]
+When does the on-call handoff happen? -> The on-call handoff happens at 09:30 UTC on Mondays, based on the note found.
+  [stats] seconds=11.2 input_tokens=4203 output_tokens=139 steps=3 tool_calls=2 duplicate_calls=0 chat_input_tokens=[230, 288, 3685] tool_output_chars=[('search_notes', 10), ('read_note', 19204)]
+exit=0 elapsed=312s

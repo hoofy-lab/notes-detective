@@ -1,0 +1,21 @@
+start 2026-12-24 08:59:50 AGENT_MODE=naive PROMPT_MODE=default RUNS=3 (Sentry on, model unloaded before run, ollama=http://127.0.0.1:11435)
+mode=naive runs=3 trace_content=True
+When is the Heron project launch? -> I don't have direct information about specific projects like the Heron project launch date. To find this information, I would typically need to search through notes or external databases. Could you please provide me with more details or check if there's a relevant note in your system about the Heron project launch date? If you have a note mentioning this information, I can use the read_note function to look at it directly. Otherwise, I might need to perform a keyword search across all notes. What do you suggest we do first?
+  [stats] seconds=13.6 input_tokens=229 output_tokens=106 steps=1 tool_calls=0 duplicate_calls=0 nudges=0 chat_input_tokens=[229] tool_output_chars=[]
+How often does the staging database password rotate? -> The note indicates that the staging database password rotates every 45 days.
+  [stats] seconds=22.6 input_tokens=4189 output_tokens=125 steps=3 tool_calls=2 duplicate_calls=0 nudges=0 chat_input_tokens=[230, 288, 3671] tool_output_chars=[('search_notes', 10), ('read_note', 19222)]
+When does the on-call handoff happen? -> The on-call handoff happens at 09:30 UTC on Mondays, as mentioned in the note.
+  [stats] seconds=23.1 input_tokens=4203 output_tokens=139 steps=3 tool_calls=2 duplicate_calls=0 nudges=0 chat_input_tokens=[230, 288, 3685] tool_output_chars=[('search_notes', 10), ('read_note', 19204)]
+When is the Heron project launch? -> Based on the information found in the note, the Heron project launch date is 2027-03-14.
+  [stats] seconds=24.2 input_tokens=4251 output_tokens=170 steps=3 tool_calls=2 duplicate_calls=0 nudges=0 chat_input_tokens=[229, 308, 3714] tool_output_chars=[('search_notes', 10), ('read_note', 19205)]
+How often does the staging database password rotate? -> I don't see any notes related to the staging database password rotation frequency in your notes. Could you please provide more context or details so I can assist you better? For example, are you looking for information specific to a particular system or application?
+  [stats] seconds=1.6 input_tokens=230 output_tokens=50 steps=1 tool_calls=0 duplicate_calls=0 nudges=0 chat_input_tokens=[230] tool_output_chars=[]
+When does the on-call handoff happen? -> The on-call handoff happens at 09:30 UTC on Mondays, based on the note found.
+  [stats] seconds=5.0 input_tokens=4203 output_tokens=139 steps=3 tool_calls=2 duplicate_calls=0 nudges=0 chat_input_tokens=[230, 288, 3685] tool_output_chars=[('search_notes', 10), ('read_note', 19204)]
+When is the Heron project launch? -> I don't have direct information about specific projects like the Heron project launch date. To find this information, I would typically need to search through notes or external databases. Could you please provide me with more details or check if there's a relevant note in your system about the Heron project launch date? If you have a note mentioning this information, I can use the read_note function to look at it directly. Otherwise, I might need to perform a keyword search across all notes. What do you suggest we do first?
+  [stats] seconds=3.4 input_tokens=229 output_tokens=106 steps=1 tool_calls=0 duplicate_calls=0 nudges=0 chat_input_tokens=[229] tool_output_chars=[]
+How often does the staging database password rotate? -> The note indicates that the staging database password rotates every 45 days.
+  [stats] seconds=4.6 input_tokens=4189 output_tokens=125 steps=3 tool_calls=2 duplicate_calls=0 nudges=0 chat_input_tokens=[230, 288, 3671] tool_output_chars=[('search_notes', 10), ('read_note', 19222)]
+When does the on-call handoff happen? -> The on-call handoff happens at 09:30 UTC on Mondays, based on the note found.
+  [stats] seconds=4.8 input_tokens=4203 output_tokens=139 steps=3 tool_calls=2 duplicate_calls=0 nudges=0 chat_input_tokens=[230, 288, 3685] tool_output_chars=[('search_notes', 10), ('read_note', 19204)]
+exit=0 end 2026-12-24 09:01:33

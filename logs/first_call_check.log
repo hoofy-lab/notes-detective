@@ -1,0 +1,130 @@
+start 2026-12-24 08:13:32 TRIALS=20 first_call_check.py (CPU-only Ollama, fresh server, no Sentry)
+  1 naive | How often does the staging d | search_hit      | in=230 out=24  7.5s | {"query": "staging database password rotate"}
+  2 fixed | How often does the staging d | search_no_match | in=243 out=49  6.9s | {"query": "database password rotation"}
+  3 fixed | How often does the staging d | search_hit      | in=243 out=47  4.2s | {"query": "database password"}
+  4 naive | How often does the staging d | search_hit      | in=230 out=24  2.1s | {"query": "staging database password rotate"}
+  5 fixed | When is the Heron project la | search_hit      | in=242 out=63  5.8s | {"query": "Heron"}
+  6 fixed | When is the Heron project la | no_tool_call    | in=242 out=46  4.1s | I don't have direct information about specific projects like
+  7 naive | How often does the staging d | search_hit      | in=230 out=24  2.1s | {"query": "staging database password rotate"}
+  8 fixed | When is the Heron project la | no_tool_call    | in=242 out=46  3.8s | I don't have direct information about specific projects like
+  9 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.0s | {"query": "on-call handoff"}
+ 10 naive | When is the Heron project la | search_hit      | in=229 out=23  1.9s | {"query": "Heron project launch"}
+ 11 naive | How often does the staging d | search_no_match | in=230 out=107  8.2s | {"query": "password rotation database"}
+ 12 fixed | When is the Heron project la | no_tool_call    | in=242 out=51  3.9s | I don't have direct information about specific projects like
+ 13 fixed | How often does the staging d | search_hit      | in=243 out=50  3.9s | {"query": "staging database password rotate"}
+ 14 fixed | When is the Heron project la | search_hit      | in=242 out=63  5.0s | {"query": "Heron"}
+ 15 fixed | How often does the staging d | search_hit      | in=243 out=50  3.9s | {"query": "staging database password rotate"}
+ 16 fixed | How often does the staging d | search_no_match | in=243 out=49  3.7s | {"query": "database password rotation"}
+ 17 naive | How often does the staging d | search_hit      | in=230 out=24  4.8s | {"query": "staging database password rotate"}
+ 18 naive | When does the on-call handof | search_hit      | in=230 out=23  6.3s | {"query": "on-call handoff"}
+ 19 naive | How often does the staging d | search_no_match | in=230 out=107 20.5s | {"query": "password rotation database"}
+ 20 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.4s | {"query": "on-call handoff"}
+ 21 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.0s | {"query": "on-call handoff"}
+ 22 naive | How often does the staging d | search_hit      | in=230 out=24  2.0s | {"query": "staging database password rotate"}
+ 23 fixed | How often does the staging d | search_hit      | in=243 out=50  4.1s | {"query": "staging database password rotate"}
+ 24 fixed | How often does the staging d | search_no_match | in=243 out=49  3.8s | {"query": "database password rotation"}
+ 25 naive | When is the Heron project la | search_hit      | in=229 out=23  1.9s | {"query": "Heron project launch"}
+ 26 naive | When is the Heron project la | search_hit      | in=229 out=23  1.7s | {"query": "Heron project launch"}
+ 27 fixed | When is the Heron project la | search_hit      | in=242 out=63  4.9s | {"query": "Heron"}
+ 28 naive | When does the on-call handof | search_hit      | in=230 out=23  1.9s | {"query": "on-call handoff"}
+ 29 naive | When does the on-call handof | search_hit      | in=230 out=23  1.7s | {"query": "on-call handoff"}
+ 30 fixed | When does the on-call handof | search_hit      | in=243 out=23  1.9s | {"query": "on-call handoff"}
+ 31 fixed | How often does the staging d | search_hit      | in=243 out=50  3.9s | {"query": "staging database password rotate"}
+ 32 naive | When does the on-call handof | search_hit      | in=230 out=23  1.7s | {"query": "on-call handoff"}
+ 33 fixed | When does the on-call handof | search_hit      | in=243 out=23  1.9s | {"query": "on-call handoff"}
+ 34 fixed | When is the Heron project la | no_tool_call    | in=242 out=51  3.9s | I don't have direct information about specific projects like
+ 35 naive | When is the Heron project la | search_hit      | in=229 out=23  1.9s | {"query": "Heron project launch"}
+ 36 fixed | How often does the staging d | search_hit      | in=243 out=50  4.2s | {"query": "staging database password rotate"}
+ 37 fixed | How often does the staging d | search_no_match | in=243 out=49  4.1s | {"query": "database password rotation"}
+ 38 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.1s | {"query": "on-call handoff"}
+ 39 naive | When does the on-call handof | search_hit      | in=230 out=23  2.0s | {"query": "on-call handoff"}
+ 40 naive | When is the Heron project la | search_hit      | in=229 out=23  2.1s | {"query": "Heron project launch"}
+ 41 fixed | When does the on-call handof | search_hit      | in=243 out=23  1.7s | {"query": "on-call handoff"}
+ 42 naive | When does the on-call handof | search_hit      | in=230 out=23  1.9s | {"query": "on-call handoff"}
+ 43 naive | When is the Heron project la | search_hit      | in=229 out=23  2.1s | {"query": "Heron project launch"}
+ 44 naive | When is the Heron project la | search_hit      | in=229 out=23  1.7s | {"query": "Heron project launch"}
+ 45 fixed | When is the Heron project la | no_tool_call    | in=242 out=51  4.0s | I don't have direct information about specific projects like
+ 46 naive | How often does the staging d | search_no_match | in=230 out=107  8.4s | {"query": "password rotation database"}
+ 47 fixed | When is the Heron project la | no_tool_call    | in=242 out=46  3.8s | I don't have direct information about specific projects like
+ 48 naive | When does the on-call handof | search_hit      | in=230 out=23  2.1s | {"query": "on-call handoff"}
+ 49 naive | When is the Heron project la | search_hit      | in=229 out=23  2.0s | {"query": "Heron project launch"}
+ 50 naive | When does the on-call handof | search_hit      | in=230 out=23  2.1s | {"query": "on-call handoff"}
+ 51 naive | How often does the staging d | search_no_match | in=230 out=107 10.0s | {"query": "password rotation database"}
+ 52 naive | When does the on-call handof | search_hit      | in=230 out=23  2.3s | {"query": "on-call handoff"}
+ 53 naive | When does the on-call handof | search_hit      | in=230 out=57  5.0s | {"query": "on-call handoff"}
+ 54 fixed | When is the Heron project la | no_tool_call    | in=242 out=46  4.1s | I don't have direct information about specific projects like
+ 55 naive | When does the on-call handof | search_hit      | in=230 out=57  5.1s | {"query": "on-call handoff"}
+ 56 fixed | How often does the staging d | search_hit      | in=243 out=50  5.1s | {"query": "staging database password rotate"}
+ 57 fixed | How often does the staging d | search_no_match | in=243 out=49  4.6s | {"query": "database password rotation"}
+ 58 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.3s | {"query": "on-call handoff"}
+ 59 naive | When is the Heron project la | search_hit      | in=229 out=23  2.3s | {"query": "Heron project launch"}
+ 60 naive | How often does the staging d | search_no_match | in=230 out=107  9.9s | {"query": "password rotation database"}
+ 61 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.1s | {"query": "on-call handoff"}
+ 62 naive | When does the on-call handof | search_hit      | in=230 out=23  2.3s | {"query": "on-call handoff"}
+ 63 naive | How often does the staging d | search_no_match | in=230 out=107 10.4s | {"query": "password rotation database"}
+ 64 naive | How often does the staging d | search_hit      | in=230 out=24  2.2s | {"query": "staging database password rotate"}
+ 65 fixed | When is the Heron project la | no_tool_call    | in=242 out=51  4.8s | I don't have direct information about specific projects like
+ 66 naive | When does the on-call handof | search_hit      | in=230 out=23  2.4s | {"query": "on-call handoff"}
+ 67 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.4s | {"query": "on-call handoff"}
+ 68 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.2s | {"query": "on-call handoff"}
+ 69 fixed | When is the Heron project la | no_tool_call    | in=242 out=51  4.9s | I don't have direct information about specific projects like
+ 70 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.3s | {"query": "on-call handoff"}
+ 71 naive | When is the Heron project la | search_hit      | in=229 out=23  2.3s | {"query": "Heron project launch"}
+ 72 naive | How often does the staging d | search_no_match | in=230 out=107 10.4s | {"query": "password rotation database"}
+ 73 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.2s | {"query": "on-call handoff"}
+ 74 fixed | How often does the staging d | search_hit      | in=243 out=50  5.0s | {"query": "staging database password rotate"}
+ 75 fixed | When is the Heron project la | search_hit      | in=242 out=63  5.9s | {"query": "Heron"}
+ 76 fixed | How often does the staging d | search_hit      | in=243 out=50  5.0s | {"query": "staging database password rotate"}
+ 77 fixed | How often does the staging d | search_no_match | in=243 out=49  4.6s | {"query": "database password rotation"}
+ 78 fixed | When is the Heron project la | search_hit      | in=242 out=63  6.0s | {"query": "Heron"}
+ 79 naive | When is the Heron project la | search_hit      | in=229 out=23  2.2s | {"query": "Heron project launch"}
+ 80 naive | When is the Heron project la | search_hit      | in=229 out=23  2.1s | {"query": "Heron project launch"}
+ 81 naive | How often does the staging d | search_no_match | in=230 out=107 10.2s | {"query": "password rotation database"}
+ 82 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.3s | {"query": "on-call handoff"}
+ 83 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.1s | {"query": "on-call handoff"}
+ 84 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.2s | {"query": "on-call handoff"}
+ 85 fixed | When is the Heron project la | no_tool_call    | in=242 out=51  4.7s | I don't have direct information about specific projects like
+ 86 naive | How often does the staging d | search_hit      | in=230 out=24  2.1s | {"query": "staging database password rotate"}
+ 87 fixed | When is the Heron project la | no_tool_call    | in=242 out=46  4.4s | I don't have direct information about specific projects like
+ 88 naive | When is the Heron project la | search_hit      | in=229 out=23  2.3s | {"query": "Heron project launch"}
+ 89 naive | How often does the staging d | search_no_match | in=230 out=107 10.1s | {"query": "password rotation database"}
+ 90 naive | When is the Heron project la | search_hit      | in=229 out=23  2.2s | {"query": "Heron project launch"}
+ 91 naive | How often does the staging d | search_no_match | in=230 out=107  9.7s | {"query": "password rotation database"}
+ 92 naive | When does the on-call handof | search_hit      | in=230 out=23  2.2s | {"query": "on-call handoff"}
+ 93 naive | When does the on-call handof | search_hit      | in=230 out=57  5.0s | {"query": "on-call handoff"}
+ 94 fixed | How often does the staging d | search_hit      | in=243 out=50  4.6s | {"query": "staging database password rotate"}
+ 95 fixed | When is the Heron project la | search_hit      | in=242 out=63  5.1s | {"query": "Heron"}
+ 96 naive | When is the Heron project la | search_hit      | in=229 out=23  1.8s | {"query": "Heron project launch"}
+ 97 naive | When is the Heron project la | search_hit      | in=229 out=23  1.7s | {"query": "Heron project launch"}
+ 98 naive | When is the Heron project la | search_hit      | in=229 out=23  1.7s | {"query": "Heron project launch"}
+ 99 fixed | How often does the staging d | search_hit      | in=243 out=50  4.2s | {"query": "staging database password rotate"}
+100 naive | When does the on-call handof | search_hit      | in=230 out=23  2.0s | {"query": "on-call handoff"}
+101 naive | When is the Heron project la | search_hit      | in=229 out=23  2.0s | {"query": "Heron project launch"}
+102 naive | When does the on-call handof | search_hit      | in=230 out=23  2.1s | {"query": "on-call handoff"}
+103 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.1s | {"query": "on-call handoff"}
+104 naive | How often does the staging d | search_no_match | in=230 out=107  8.6s | {"query": "password rotation database"}
+105 fixed | When does the on-call handof | search_hit      | in=243 out=23  1.7s | {"query": "on-call handoff"}
+106 fixed | How often does the staging d | search_hit      | in=243 out=50 12.9s | {"query": "staging database password rotate"}
+107 fixed | When is the Heron project la | search_hit      | in=242 out=63  6.8s | {"query": "Heron"}
+108 fixed | How often does the staging d | search_hit      | in=243 out=50 14.4s | {"query": "staging database password rotate"}
+109 naive | How often does the staging d | search_hit      | in=230 out=24  1.9s | {"query": "staging database password rotate"}
+110 naive | When does the on-call handof | search_hit      | in=230 out=23  2.1s | {"query": "on-call handoff"}
+111 fixed | How often does the staging d | search_no_match | in=243 out=49  4.6s | {"query": "database password rotation"}
+112 naive | When is the Heron project la | search_hit      | in=229 out=23  2.2s | {"query": "Heron project launch"}
+113 naive | When does the on-call handof | search_hit      | in=230 out=23  2.4s | {"query": "on-call handoff"}
+114 fixed | When is the Heron project la | search_hit      | in=242 out=63  5.9s | {"query": "Heron"}
+115 fixed | When is the Heron project la | no_tool_call    | in=242 out=46  4.2s | I don't have direct information about specific projects like
+116 naive | When is the Heron project la | search_hit      | in=229 out=23  2.3s | {"query": "Heron project launch"}
+117 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.3s | {"query": "on-call handoff"}
+118 naive | When does the on-call handof | search_hit      | in=230 out=23  2.2s | {"query": "on-call handoff"}
+119 naive | How often does the staging d | search_no_match | in=230 out=107 10.0s | {"query": "password rotation database"}
+120 fixed | When does the on-call handof | search_hit      | in=243 out=23  2.1s | {"query": "on-call handoff"}
+
+summary (out of 20 each)
+fixed | How often does the staging d | search_hit=13, search_no_match=7
+fixed | When does the on-call handof | search_hit=20
+fixed | When is the Heron project la | no_tool_call=12, search_hit=8
+naive | How often does the staging d | search_hit=8, search_no_match=12
+naive | When does the on-call handof | search_hit=20
+naive | When is the Heron project la | search_hit=20
+exit=0

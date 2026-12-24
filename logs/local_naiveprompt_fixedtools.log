@@ -1,0 +1,22 @@
+start 2026-12-24 08:11:46 AGENT_MODE=naive TOOLS_MODE=fixed (CPU-only Ollama, no Sentry)
+[warn] SENTRY_DSN is not set: running without sending traces.
+mode=naive-prompt-fixed-tools runs=3 trace_content=True
+When is the Heron project launch? -> The Heron project launch date is scheduled for 2027-03-14.
+  [stats] seconds=4.7 input_tokens=526 output_tokens=45 steps=2 tool_calls=1 duplicate_calls=0 chat_input_tokens=[229, 297] tool_output_chars=[('search_notes', 60)]
+How often does the staging database password rotate? -> Based on the information found in note_11.md, the staging database password rotates every 45 days.
+  [stats] seconds=4.6 input_tokens=521 output_tokens=48 steps=2 tool_calls=1 duplicate_calls=0 chat_input_tokens=[230, 291] tool_output_chars=[('search_notes', 68)]
+When does the on-call handoff happen? -> The on-call handoff happens at 09:30 UTC on Mondays.
+  [stats] seconds=4.1 input_tokens=525 output_tokens=41 steps=2 tool_calls=1 duplicate_calls=0 chat_input_tokens=[230, 295] tool_output_chars=[('search_notes', 67)]
+When is the Heron project launch? -> The Heron project launch date is scheduled for 2027-03-14.
+  [stats] seconds=4.7 input_tokens=526 output_tokens=45 steps=2 tool_calls=1 duplicate_calls=0 chat_input_tokens=[229, 297] tool_output_chars=[('search_notes', 60)]
+How often does the staging database password rotate? -> There were no notes found that specifically mention how often the staging database password rotates. Could you provide more context or details about the database system you're referring to? This might help in finding relevant information.
+  [stats] seconds=13.8 input_tokens=514 output_tokens=148 steps=2 tool_calls=1 duplicate_calls=0 chat_input_tokens=[230, 284] tool_output_chars=[('search_notes', 10)]
+When does the on-call handoff happen? -> The on-call handoff happens at 09:30 UTC on Mondays, according to the notes.
+  [stats] seconds=7.6 input_tokens=538 output_tokens=80 steps=2 tool_calls=1 duplicate_calls=0 chat_input_tokens=[230, 308] tool_output_chars=[('search_notes', 67)]
+When is the Heron project launch? -> The Heron project launch date is scheduled for 2027-03-14.
+  [stats] seconds=4.8 input_tokens=526 output_tokens=45 steps=2 tool_calls=1 duplicate_calls=0 chat_input_tokens=[229, 297] tool_output_chars=[('search_notes', 60)]
+How often does the staging database password rotate? -> Based on the information found in note_11.md, the staging database password rotates every 45 days.
+  [stats] seconds=4.9 input_tokens=521 output_tokens=48 steps=2 tool_calls=1 duplicate_calls=0 chat_input_tokens=[230, 291] tool_output_chars=[('search_notes', 68)]
+When does the on-call handoff happen? -> The on-call handoff happens at 09:30 UTC on Mondays.
+  [stats] seconds=4.5 input_tokens=525 output_tokens=41 steps=2 tool_calls=1 duplicate_calls=0 chat_input_tokens=[230, 295] tool_output_chars=[('search_notes', 67)]
+exit=0 elapsed=54s

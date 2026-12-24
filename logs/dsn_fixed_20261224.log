@@ -1,0 +1,21 @@
+start 2026-12-24 08:59:19 AGENT_MODE=fixed PROMPT_MODE=default RUNS=3 (Sentry on, model unloaded before run, ollama=http://127.0.0.1:11435)
+mode=fixed runs=3 trace_content=True
+When is the Heron project launch? -> The Heron project launch date is 2027-03-14.
+  [stats] seconds=12.5 input_tokens=552 output_tokens=43 steps=2 tool_calls=1 duplicate_calls=0 nudges=0 chat_input_tokens=[242, 310] tool_output_chars=[('search_notes', 60)]
+How often does the staging database password rotate? -> The staging database password rotates every 45 days, as mentioned in note_11.md.
+  [stats] seconds=2.7 input_tokens=553 output_tokens=70 steps=2 tool_calls=1 duplicate_calls=0 nudges=0 chat_input_tokens=[243, 310] tool_output_chars=[('search_notes', 68)]
+When does the on-call handoff happen? -> The on-call handoff happens at 09:30 UTC on Mondays.
+  [stats] seconds=1.8 input_tokens=551 output_tokens=41 steps=2 tool_calls=1 duplicate_calls=0 nudges=0 chat_input_tokens=[243, 308] tool_output_chars=[('search_notes', 67)]
+When is the Heron project launch? -> The Heron project launch date is 2027-03-14.
+  [stats] seconds=1.8 input_tokens=552 output_tokens=43 steps=2 tool_calls=1 duplicate_calls=0 nudges=0 chat_input_tokens=[242, 310] tool_output_chars=[('search_notes', 60)]
+How often does the staging database password rotate? -> The staging database password rotates every 45 days, as mentioned in note_11.md.
+  [stats] seconds=2.7 input_tokens=553 output_tokens=70 steps=2 tool_calls=1 duplicate_calls=0 nudges=0 chat_input_tokens=[243, 310] tool_output_chars=[('search_notes', 68)]
+When does the on-call handoff happen? -> The on-call handoff happens at 09:30 UTC on Mondays.
+  [stats] seconds=1.8 input_tokens=551 output_tokens=41 steps=2 tool_calls=1 duplicate_calls=0 nudges=0 chat_input_tokens=[243, 308] tool_output_chars=[('search_notes', 67)]
+When is the Heron project launch? -> The Heron project launch date is 2027-03-14.
+  [stats] seconds=1.8 input_tokens=552 output_tokens=43 steps=2 tool_calls=1 duplicate_calls=0 nudges=0 chat_input_tokens=[242, 310] tool_output_chars=[('search_notes', 60)]
+How often does the staging database password rotate? -> The staging database password rotates every 45 days, as mentioned in note_11.md.
+  [stats] seconds=2.7 input_tokens=553 output_tokens=70 steps=2 tool_calls=1 duplicate_calls=0 nudges=0 chat_input_tokens=[243, 310] tool_output_chars=[('search_notes', 68)]
+When does the on-call handoff happen? -> The on-call handoff happens at 09:30 UTC on Mondays.
+  [stats] seconds=1.8 input_tokens=551 output_tokens=41 steps=2 tool_calls=1 duplicate_calls=0 nudges=0 chat_input_tokens=[243, 308] tool_output_chars=[('search_notes', 67)]
+exit=0 end 2026-12-24 08:59:49
